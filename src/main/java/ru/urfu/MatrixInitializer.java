@@ -11,7 +11,6 @@ public class MatrixInitializer {
     private long sum = 0;
 
     /**
-     * TODO выполнить задание:
      * <p><b>Задание должно быть выполнено с использованием возможностей отладки.
      * Изменять код нельзя! (кроме задания на исправление ошибки)</b></p>
      * <p><b>Логирование нужно применять <u>только</u> в последнем задании!</b></p>
@@ -58,7 +57,7 @@ public class MatrixInitializer {
                 ? matrix[i - 1][j]
                 : 0L;
         long left = j > 0
-                ? matrix[i + 1][j - 1]
+                ? matrix[i][j - 1]
                 : 1L;
         return ((left - up + i) * (j / 10 + 1)) / 8;
     }
